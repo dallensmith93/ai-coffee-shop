@@ -1,0 +1,37 @@
+[
+  {
+    "id": "b1",
+    "name": "Maya",
+    "role": "barista",
+    "experienceLevel": "senior",
+    "specialties": ["espresso", "cold"],
+    "onShift": true,
+    "currentLoad": 1
+  },
+  {
+    "id": "b2",
+    "name": "Noah",
+    "role": "barista",
+    "experienceLevel": "mid",
+    "specialties": ["tea", "cold"],
+    "onShift": true,
+    "currentLoad": 0
+  },
+  {
+    "id": "b3",
+    "name": "Iris",
+    "role": "barista",
+    "experienceLevel": "senior",
+    "specialties": ["espresso"],
+    "onShift": true,
+    "currentLoad": 2
+  },
+  {
+    "id": "m1",
+    "name": "Jordan",
+    "role": "manager",
+    "experienceLevel": "senior",
+    "specialties": [],
+    "onShift": true
+  }
+]

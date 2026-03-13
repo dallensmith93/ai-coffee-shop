@@ -1,0 +1,44 @@
+[
+  {
+    "id": "latte",
+    "name": "Caffe Latte",
+    "category": "espresso",
+    "basePrice": 5.25,
+    "prepComplexity": 3
+  },
+  {
+    "id": "americano",
+    "name": "Americano",
+    "category": "espresso",
+    "basePrice": 3.75,
+    "prepComplexity": 1
+  },
+  {
+    "id": "cappuccino",
+    "name": "Cappuccino",
+    "category": "espresso",
+    "basePrice": 4.95,
+    "prepComplexity": 3
+  },
+  {
+    "id": "mocha",
+    "name": "Mocha",
+    "category": "espresso",
+    "basePrice": 5.75,
+    "prepComplexity": 4
+  },
+  {
+    "id": "matcha",
+    "name": "Matcha Latte",
+    "category": "tea",
+    "basePrice": 5.5,
+    "prepComplexity": 3
+  },
+  {
+    "id": "coldbrew",
+    "name": "Cold Brew",
+    "category": "cold",
+    "basePrice": 4.5,
+    "prepComplexity": 2
+  }
+]

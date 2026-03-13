@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Coffee Shop Operator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Operator Console</p>
+          <h1>AI Coffee Shop</h1>
+          <p class="hero-copy">
+            Watch the manager agent prioritize the queue, route drinks to the right barista, and increase menu
+            pricing when the morning rush hits.
+          </p>
+        </div>
+        <div class="control-card">
+          <label for="hourRange">Simulated hour</label>
+          <div class="range-row">
+            <input id="hourRange" type="range" min="0" max="23" value="8" />
+            <strong id="hourValue">08:00</strong>
+          </div>
+          <button id="refreshButton" type="button">Refresh Operator</button>
+        </div>
+      </header>
+
+      <main class="dashboard">
+        <section class="summary-grid" id="summaryGrid"></section>
+
+        <section class="panel panel-wide">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Queue</p>
+              <h2>Priority Orders</h2>
+            </div>
+            <span class="status-pill" id="rushStatus">Loading</span>
+          </div>
+          <div id="ordersTable" class="table-wrap"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Team</p>
+              <h2>Barista Assignments</h2>
+            </div>
+          </div>
+          <div id="baristaAssignments" class="stack-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-kicker">Revenue</p>
+              <h2>Dynamic Pricing</h2>
+            </div>
+          </div>
+          <div id="menuPricing" class="stack-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

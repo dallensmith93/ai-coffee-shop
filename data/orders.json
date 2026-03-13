@@ -1,0 +1,58 @@
+[
+  {
+    "id": "o1001",
+    "drinkId": "latte",
+    "size": "large",
+    "channel": "mobile",
+    "customerTier": "vip",
+    "placedAt": "2026-03-13T13:50:00.000Z"
+  },
+  {
+    "id": "o1002",
+    "drinkId": "americano",
+    "size": "small",
+    "channel": "register",
+    "customerTier": "standard",
+    "placedAt": "2026-03-13T13:56:00.000Z"
+  },
+  {
+    "id": "o1003",
+    "drinkId": "matcha",
+    "size": "medium",
+    "channel": "mobile",
+    "customerTier": "standard",
+    "placedAt": "2026-03-13T13:48:00.000Z"
+  },
+  {
+    "id": "o1004",
+    "drinkId": "mocha",
+    "size": "large",
+    "channel": "register",
+    "customerTier": "vip",
+    "placedAt": "2026-03-13T13:46:00.000Z"
+  },
+  {
+    "id": "o1005",
+    "drinkId": "coldbrew",
+    "size": "medium",
+    "channel": "mobile",
+    "customerTier": "standard",
+    "placedAt": "2026-03-13T13:58:00.000Z"
+  },
+  {
+    "id": "o1006",
+    "drinkId": "cappuccino",
+    "size": "small",
+    "channel": "register",
+    "customerTier": "standard",
+    "placedAt": "2026-03-13T13:52:00.000Z"
+  },
+  {
+    "id": "o1007",
+    "drinkId": "latte",
+    "size": "medium",
+    "channel": "register",
+    "customerTier": "standard",
+    "placedAt": "2026-03-13T13:54:00.000Z"
+  }
+]
